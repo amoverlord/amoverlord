@@ -5,8 +5,8 @@
 - <b>osTicket (Help Desk Ticketing System)</b>
   - [osTicket: Ticket Lifecycle Examples](https://github.com/amoverlord/ticket-lifecycle)
 - <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/amoverlord/configure-ad)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/amoverlord/azure-network-protocols)
+  - [Configuring Active Directory within Azure VMs Lab](https://github.com/amoverlord/configure-ad)
+  - [Scenario: Company Directory with Network and File Sharing]()
 
 <h2>🤳Connect with me:</h2>
 
